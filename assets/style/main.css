@@ -1,0 +1,210 @@
+nav{
+    background-color: darkcyan;
+    display: flex;
+    justify-content: right;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+
+}
+nav ul li{
+    margin: 0 20px 0 20px;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+nav ul li a:hover{
+    background-color: white;
+    color: black;
+    
+}
+
+.hero-image{
+    background-image: url("https://cdn.pixabay.com/photo/2017/06/15/05/05/skin-2404166_640.jpg");
+    background-size: cover;
+    height: 500px;
+    background-position: center;
+    margin-top: 20px;
+
+}
+
+.hero-text{
+    text-align: center;
+    position: relative;
+    top: 50%;
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    background-color: darkcyan;
+    color: aliceblue;
+    margin: 0px;
+    position: fixed;
+    padding: 5px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+body {
+  padding-bottom: 40px; /* prevent footer overlap with content */
+}
+
+/* Start of About page Styles */
+
+main{
+    background-color: azure;
+    padding: 20px;
+}
+
+#about-us h1{
+    text-align: center;
+    font-size: 28px;
+    color: darkcyan;
+
+}
+
+#about-us h2{
+    color: darkcyan;
+    font-size: 23px;
+    border-bottom: 2px solid darkcyan;
+}
+
+#about-us p, #about-us ul, #about-us ol{
+    color: black;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+.content p{
+    color: black;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+/* Start of Contact page styles */
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.form{
+    flex: 1;
+    max-width: 400px;
+}
+.form-group{
+    margin-bottom: 15px;
+}
+.input input, textarea{
+    width: 100%;
+    padding: 8px;
+
+}
+input[type="submit"]{
+    padding: 10px 20px;
+    background-color: darkcyan;
+    color: whitesmoke;
+    border: none;
+}
+.map{
+    flex: 1;
+}
+.map iframe{
+    width: 100%;
+
+}
+
+/* label[type="comment"]{
+    background-color: grey;
+} */
+
+/* Table styles */
+
+.table-section{
+    max-width: 800px;
+    padding: 10px;
+    margin: 20px;
+}
+table{
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+thead th{
+    background: darkcyan;
+    padding: 6px;
+    text-align: left;
+    border-bottom: 2px solid black;
+}
+tbody td{
+    background: #27D3F5;
+    padding: 4px;
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.gallery-item {
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden; /* hides image overflow on hover/resize */
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes image fill box neatly */
+  display: block;
+  border-radius: 10px;
+}
+
+/* STYLING BOOTSTRAP CUSTOM CAROUSEL */
+/* Set a consistent carousel height and prevent overstretching */
+
+.carousel {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 90vh; /* 90% of viewport height */
+  object-fit: cover;
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 40px; /* distance from bottom of image */
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  background: rgba(0, 0, 0, 0.4); /* optional semi-transparent background */
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+
